@@ -1,22 +1,21 @@
 package com.example.arrayimplimentation
 
-import android.app.AlertDialog
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.CheckBox
-import android.widget.EditText
 import android.widget.TextView
-import android.widget.Toast
 import androidx.recyclerview.widget.RecyclerView
 
 
-class Myadapter(var context: Context,
-                private var itemlist:ArrayList<Item>,
-                private var checkInterface: CheckInterface,
-                private var customDialogue: CustomDialogue): RecyclerView.Adapter<Myadapter.ViewHolder>() {
+class Myadapter(
+    var context: Context,
+    private var itemlist: ArrayList<Item>,
+    private var checkInterface: CheckInterface,
+    private var customDialogue: CustomDialogue
+) : RecyclerView.Adapter<Myadapter.ViewHolder>() {
     val selectedItems = HashSet<Item>()
 
     class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
@@ -25,7 +24,6 @@ class Myadapter(var context: Context,
         var age = itemView.findViewById<TextView>(R.id.textage)
         var checkbox = itemView.findViewById<CheckBox>(R.id.checkedbox)
         var btn = itemView.findViewById<Button>(R.id.delete)
-
 
     }
 
